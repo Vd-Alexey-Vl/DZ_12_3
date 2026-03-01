@@ -26,6 +26,7 @@ int main()
     std::cout << std::endl;
     */
     std::ofstream file("out.txt");
+    file << size << std::endl;
     for (int i = size - 1; i >= 0; i--) 
     {
         file << arr[i] << " ";
